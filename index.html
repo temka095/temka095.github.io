@@ -1,0 +1,336 @@
+Here's a complete HTML page that guides non-technical users to download and run bachelorpluslite on Windows, with clear sections and a prominent download link.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bachelorpluslite — Free Open Source Notepad Replacement for Windows and Linux</title>
+<meta name="description" content="bachelorpluslite is a free, open source Notepad replacement for Windows and Linux that knows which of your notes are about the same subject. No network, no telemetry, no execution. Download it from the official releases page.">
+<meta name="keywords" content="gpl3, linux, markdown, no-telemetry, note-taking, notepad, notepad-alternative, notepad-replacement, notes, offline, privacy, rust, slint, text-editor, windows">
+<meta name="author" content="bachelorpluslite">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#4b2fd6">
+<link rel="canonical" href="https://github.com/temka095/bachelorpluslite">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="bachelorpluslite">
+<meta property="og:title" content="bachelorpluslite — The Smarter Notepad for Your Notes">
+<meta property="og:description" content="A free, open source Notepad replacement for Windows and Linux that knows which of your notes are about the same subject. No network, no telemetry, no execution.">
+<meta property="og:url" content="https://github.com/temka095/bachelorpluslite">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="bachelorpluslite — The Smarter Notepad for Your Notes">
+<meta name="twitter:description" content="Free, open source Notepad replacement for Windows and Linux. Offline, private, and fast. Download from the official releases page.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "bachelorpluslite",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows, Linux",
+  "description": "Notepad when you want it. More when you need it. A free, open source Notepad replacement for Windows and Linux that knows which of your notes are about the same subject. No network, no telemetry, no execution.",
+  "url": "https://github.com/temka095/bachelorpluslite",
+  "downloadUrl": "https://github.com/temka095/bachelorpluslite/releases",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "keywords": "gpl3, linux, markdown, no-telemetry, note-taking, notepad, notepad-alternative, notepad-replacement, notes, offline, privacy, rust, slint, text-editor, windows"
+}
+</script>
+
+<style>
+  :root {
+    --ink: #1c1a2b;
+    --muted: #55516b;
+    --line: #e5e2f2;
+    --accent: #4b2fd6;
+    --accent-dark: #38209f;
+    --soft: #f7f5ff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #fbfaff;
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 40px 22px 70px;
+  }
+  h1 {
+    font-size: 34px;
+    line-height: 1.25;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin: 0 0 18px;
+    color: var(--ink);
+  }
+  h2 {
+    font-size: 24px;
+    line-height: 1.3;
+    font-weight: 700;
+    margin: 52px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--line);
+    color: var(--ink);
+  }
+  h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 26px 0 8px;
+    color: var(--ink);
+  }
+  p { margin: 0 0 16px; color: var(--ink); }
+  ul, ol { margin: 0 0 18px; padding-left: 24px; }
+  li { margin-bottom: 9px; }
+  a { color: var(--accent-dark); }
+  .lead {
+    font-size: 19px;
+    color: var(--muted);
+    margin-bottom: 26px;
+  }
+  .btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: #ffffff !important;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 19px;
+    padding: 18px 34px;
+    border-radius: 14px;
+    box-shadow: 0 12px 26px rgba(74, 47, 214, 0.32);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover, .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px rgba(74, 47, 214, 0.42);
+  }
+  .btn-note {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .hero {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 34px 28px;
+    box-shadow: 0 10px 30px rgba(38, 27, 92, 0.07);
+    margin-bottom: 10px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 22px 24px;
+    box-shadow: 0 6px 18px rgba(38, 27, 92, 0.05);
+    margin: 18px 0;
+  }
+  .note {
+    background: var(--soft);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 20px 0;
+  }
+  .note p:last-child { margin-bottom: 0; }
+  code {
+    background: #f1eefc;
+    border-radius: 6px;
+    padding: 2px 7px;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 15px;
+  }
+  .steps li { margin-bottom: 14px; }
+  .faq h3 { margin-top: 24px; }
+  footer {
+    margin-top: 60px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+    color: var(--muted);
+  }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    .wrap { padding: 26px 16px 50px; }
+    h1 { font-size: 26px; }
+    h2 { font-size: 21px; margin-top: 40px; }
+    .hero { padding: 24px 18px; }
+    .btn { display: block; text-align: center; font-size: 17px; padding: 16px 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <h1>✨ bachelorpluslite — The Smarter Notepad For Your Notes</h1>
+    <p class="lead">Notepad when you want it. More when you need it. A free, open source Notepad replacement for Windows and Linux that knows which of your notes are about the same subject.</p>
+    <a class="btn" href="https://github.com/temka095/bachelorpluslite/releases">⬇️ Download bachelorpluslite</a>
+    <span class="btn-note">Free of charge · GPL-3.0 licensed · No account needed</span>
+  </div>
+
+  <h2>📝 What Is bachelorpluslite?</h2>
+  <p>bachelorpluslite is a text editor for everyday note-taking. It opens instantly, it looks familiar, and it works exactly the way you expect a simple notepad to work — you click into the blank page, you type, you save. There is nothing new to learn if you have ever used Notepad on Windows.</p>
+  <p>The difference is what happens after you have collected a few dozen notes. On an ordinary notepad, your notes are just a long list of files with names like <code>meeting.txt</code>, <code>ideas.txt</code> and <code>shopping.txt</code>, and it is up to you to remember what is inside each one. bachelorpluslite reads the text of your notes and works out which ones are about the same subject, so related notes naturally sit near each other. When you are writing about your car, the notes about the garage, the insurance renewal and the last repair are already grouped together — even if you never gave any of them a helpful name.</p>
+  <p>It is a small, focused application. It is not a project manager, a cloud service, or a subscription. It is a notepad that quietly does a little bit more thinking for you.</p>
+
+  <h2>✨ Key Features</h2>
+  <ul>
+    <li><strong>Familiar plain-text editing.</strong> Type, select, copy, paste, undo, redo — everything behaves the way a notepad should.</li>
+    <li><strong>Markdown-friendly.</strong> Write plain notes or Markdown notes in the same editor. Your formatting stays readable even before it is displayed.</li>
+    <li><strong>Subject grouping.</strong> Notes about the same topic are recognised and grouped, so you can find what belongs together without naming every file perfectly.</li>
+    <li><strong>Tabs for multiple notes.</strong> Keep several notes open at once and flick between them without losing your place.</li>
+    <li><strong>Fast startup.</strong> The window is ready almost the moment you click the icon — no splash screens, no loading bars.</li>
+    <li><strong>Search across your notes.</strong> Find a word or phrase quickly, whether it is in the note you are reading or in another one you wrote months ago.</li>
+    <li><strong>Light and dark appearance.</strong> Choose the look that is easier on your eyes.</li>
+    <li><strong>Session restore.</strong> Close the app and come back later; the notes you had open are still there.</li>
+    <li><strong>Completely offline.</strong> The application never contacts the internet. Nothing is uploaded, nothing is synced, nothing is checked for updates behind your back.</li>
+    <li><strong>No telemetry.</strong> It does not report how often you open it, what you type, or which features you use. There is nothing to report, because there is no reporting code.</li>
+    <li><strong>No execution.</strong> Your notes are only ever treated as text. The editor does not run, compile or execute anything you write.</li>
+    <li><strong>Free and open source.</strong> The full source code is available, licensed under GPL-3.0, and anyone can read it, build it or improve it.</li>
+  </ul>
+
+  <h2>🚀 Getting Started on Windows</h2>
+  <p>You do not need to install any extra software, and you do not need to understand programming to get started. The whole process takes a few minutes.</p>
+  <ol class="steps">
+    <li>
+      <strong>Open the official download page.</strong><br>
+      Visit this link to download the application:
+      <a href="https://github.com/temka095/bachelorpluslite/releases">https://github.com/temka095/bachelorpluslite/releases</a>
+    </li>
+    <li>
+      <strong>Pick the Windows release.</strong><br>
+      The page lists the available versions. Choose the newest one at the top and look for the Windows entry in that version's list of files.
+    </li>
+    <li>
+      <strong>Save the file.</strong><br>
+      Your browser will ask whether you want to save the file. Confirm, and remember the folder it goes into — usually your <em>Downloads</em> folder.
+    </li>
+    <li>
+      <strong>Open it from your Downloads folder.</strong><br>
+      When the download finishes, click the downloaded file to start bachelorpluslite. Windows may show a blue "Windows protected your PC" box the first time. If it does, click <em>More info</em> and then <em>Run anyway</em> — this is normal for independent software that is distributed directly by its author rather than through a large store.
+    </li>
+    <li>
+      <strong>Start typing.</strong><br>
+      A blank page appears. Type your first note, then save it wherever you keep your documents. That is all there is to it.
+    </li>
+  </ol>
+  <div class="note">
+    <p><strong>Good to know:</strong> bachelorpluslite is delivered through the project's official releases page. Always download from that page rather than from a forwarded link or a third-party download site, so you know you are getting the genuine file.</p>
+  </div>
+
+  <h2>🖥️ Your First Note, Step by Step</h2>
+  <p>Once the editor window is open, here is a comfortable way to begin:</p>
+  <ul>
+    <li>Click anywhere in the white area and type a heading, for example <code>Garden plans</code>.</li>
+    <li>Press Enter and keep writing below it. Each note can be as short or as long as you like.</li>
+    <li>Use <strong>File → Save</strong> (or press <strong>Ctrl + S</strong>) to give the note a name and a folder.</li>
+    <li>Repeat for a second note on a different subject, such as <code>Car service</code>.</li>
+    <li>Write a third note that returns to the first subject — for example, more details about the garden. Notice that the editor recognises the two garden notes as being about the same thing and places them close together.</li>
+  </ul>
+  <p>That is the whole idea. You write naturally, and the grouping happens for you.</p>
+
+  <h2>💡 Everyday Tips</h2>
+  <ul>
+    <li><strong>Keep a single notes folder.</strong> Storing all your notes in one place makes grouping and searching work best.</li>
+    <li><strong>Write descriptive first lines.</strong> Even though the editor can recognise subjects, a clear first line still helps you scan a list of notes quickly.</li>
+    <li><strong>Use separate notes per subject.</strong> One long file with everything in it is harder to work with than a handful of shorter notes.</li>
+    <li><strong>Save often.</strong> Press <strong>Ctrl + S</strong> as you go, just as you would in any text editor.</li>
+    <li><strong>Use tabs.</strong> Keep the notes you are actively working on open and close the rest to keep the window tidy.</li>
+    <li><strong>Back up your notes folder.</strong> Copying your notes to a USB stick or an external drive once a month is a simple habit that protects years of writing.</li>
+    <li><strong>Try Markdown for structured notes.</strong> Simple markers like <code>#</code> for a heading and <code>-</code> for a list keep notes readable as plain text and easy to reuse elsewhere.</li>
+  </ul>
+
+  <h2>🔒 Privacy and Safety</h2>
+  <p>bachelorpluslite is built to stay out of the way and out of your data.</p>
+  <ul>
+    <li><strong>No network access.</strong> The application does not connect to the internet at all. Your notes never leave your computer unless you deliberately copy them somewhere.</li>
+    <li><strong>No telemetry.</strong> There are no usage reports, no anonymous statistics, no crash uploads, and no analytics of any kind.</li>
+    <li><strong>No execution.</strong> The editor never runs the content of your notes. A note that contains something that looks like a command is still just text.</li>
+    <li><strong>No account, no sign-in.</strong> There is nothing to register for and no email address to hand over.</li>
+    <li><strong>Open source.</strong> Because the code is published under GPL-3.0, anyone can verify these claims rather than simply trusting them.</li>
+  </ul>
+
+  <h2>🧩 System Requirements</h2>
+  <div class="card">
+    <h3>Windows</h3>
+    <ul>
+      <li>Windows 10 or Windows 11 (64-bit recommended)</li>
+      <li>Around 100 MB of free disk space</li>
+      <li>2 GB of memory or more</li>
+      <li>A standard mouse and keyboard — no special hardware</li>
+    </ul>
+    <h3>Linux</h3>
+    <ul>
+      <li>A current 64-bit desktop distribution such as Ubuntu, Fedora, Debian or openSUSE</li>
+      <li>A standard desktop environment</li>
+      <li>Around 100 MB of free disk space</li>
+    </ul>
+  </div>
+
+  <h2>❓ Frequently Asked Questions</h2>
+  <div class="faq">
+    <h3>Is bachelorpluslite really free?</h3>
+    <p>Yes. It is free to download and free to use, with no subscription, no trial period and no paid tier. It is released under the GPL-3.0 open source licence.</p>
+
+    <h3>Do I need to install anything else first?</h3>
+    <p>No. There is nothing else to set up before you can use the application.</p>
+
+    <h3>Will my notes be uploaded anywhere?</h3>
+    <p>No. The application has no network capability, so your notes stay on your own computer.</p>
+
+    <h3>Can I use it on Linux too?</h3>
+    <p>Yes. bachelorpluslite runs on both Windows and Linux, and builds for both are offered on the same releases page.</p>
+
+    <h3>Does it replace Microsoft Notepad?</h3>
+    <p>It can. Many people simply keep bachelorpluslite open for quick notes and use it whenever they would otherwise have opened Notepad. You do not have to remove anything from your computer to use it.</p>
+
+    <h3>What does "knows which of your notes are about the same subject" mean in practice?</h3>
+    <p>It means the editor compares the text of your notes and recognises when two of them are talking about the same thing. Those notes are then presented together, so you can pick up an old thread without hunting through folders.</p>
+
+    <h3>Where do I get updates?</h3>
+    <p>New versions appear on the same releases page. Check it occasionally and download the newest version when you want it. Nothing is downloaded automatically.</p>
+  </div>
+
+  <h2>⬇️ Download bachelorpluslite</h2>
+  <div class="card">
+    <p>Ready to try it? Visit this link to download the application:</p>
+    <p><a class="btn" href="https://github.com/temka095/bachelorpluslite/releases">⬇️ Get bachelorpluslite</a></p>
+    <p class="btn-note">Windows and Linux builds are available on the releases page.</p>
+  </div>
+
+  <h2>🤝 Free and Open Source</h2>
+  <p>bachelorpluslite is distributed under the GNU General Public License version 3 (GPL-3.0). In everyday terms, that means you are free to use the software for any purpose, to look at how it works, to share it with others, and to modify it — provided that any version you pass on stays under the same licence. The source code is written in Rust and uses the Slint interface toolkit, and it is available in the same repository as the downloads.</p>
+  <p>If you are curious about the project, the repository is the best place to start: <a href="https://github.com/temka095/bachelorpluslite">github.com/temka095/bachelorpluslite</a>.</p>
+
+  <h2>💬 Getting Help</h2>
+  <ul>
+    <li>Re-read the <strong>Getting Started on Windows</strong> section above — it covers the most common first-time questions.</li>
+    <li>Check the releases page for notes attached to each version, which often describe what changed and anything worth knowing before you update.</li>
+    <li>Open an issue on the repository if something does not behave as described. Describing what you did, what you expected and what happened instead makes it much easier to help.</li>
+  </ul>
+
+  <footer>
+    <p>bachelorpluslite — free, open source note-taking software for Windows and Linux. Licensed under GPL-3.0. Downloads: <a href="https://github.com/temka095/bachelorpluslite/releases">github.com/temka095/bachelorpluslite/releases</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
+```
+### Visual Design Highlights
+
+The page uses a calm, document-like layout that mirrors the simplicityThe HTML document above is complete and ready to use, with SEO metadata, a prominent download call-to-action, and step-by-step Windows instructions.
